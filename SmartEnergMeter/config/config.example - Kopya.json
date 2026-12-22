@@ -1,0 +1,8 @@
+{
+  "esp32_url": "http://192.168.1.158",
+  "api_key": "REPLACE_WITH_THE_SAME_16_PLUS_CHAR_API_KEY",
+  "poll_seconds": 0.4,
+  "request_timeout_seconds": 2.0,
+  "database_path": "data/o52_final.db",
+  "excel_update_seconds": 30
+}

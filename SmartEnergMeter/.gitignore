@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+config/config.json
+firmware/O52_HTTP_Final/config.h
+data/o52_final.db*
+exports/*.xlsx
